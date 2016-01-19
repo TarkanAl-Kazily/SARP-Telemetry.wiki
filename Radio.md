@@ -3,7 +3,7 @@ To transmit the data, we will make use of an off the shelf handheld radio. For i
 * It has programmable frequencies  
 * It can interface with the MicroModem through the standardized headphone jacks on the side  
 * It has achieved suitable range from initial testing  
-
+![BF-888s image from the Amazon item page](http://ecx.images-amazon.com/images/I/61xugJPzwBL._SL1200_.jpg)
 More information about the BF-888s [here](http://www.miklor.com/BF888/888-Manual.php).  
 
 ### Programmable frequencies  

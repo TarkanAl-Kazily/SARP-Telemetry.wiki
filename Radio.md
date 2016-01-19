@@ -4,7 +4,7 @@ To transmit the data, we will make use of an off the shelf handheld radio. For i
 * It can interface with the MicroModem through the standardized headphone jacks on the side  
 * It has achieved suitable range from initial testing  
 
-More information about the BF-888s [here](Baofeng 888s datasheet).  
+More information about the BF-888s [here](http://www.miklor.com/BF888/888-Manual.php).  
 
 ### Programmable frequencies  
 Using [Chirp](http://chirp.danplanet.com/projects/chirp/wiki/Home) we can program in custom frequencies into the BF-888s. The radio transmits on frequencies from 400 MHz to 470 MHz, so we are able to use any frequencies legal for Technician use in that range. It has the ability to store 16 frequencies, so by choosing a wide range of frequencies, we can better ensure that our transmissions will not be interfered with during launch, by choosing the best signal prior to launch.  

@@ -1,0 +1,2 @@
+Here is the schematic for the MicroModem device for communication between the Arduino and the radio
+![Taken from the MicroModem repository](https://github.com/markqvist/MicroModem/blob/master/Design/Schematic.pdf)

@@ -1,6 +1,8 @@
 Here is the schematic for the MicroModem device for communication between the Arduino and the radio:
 [Schematic](https://github.com/markqvist/MicroModem/blob/master/Design/Schematic.pdf)  
 
+[PTT Schematic](http://www.qsl.net/g4hbt/ptt.htm)  
+
 Important: The Line_Level_Out is the raw peak to peak voltage of the input. This can be pretty high, since we don't have any resistance limiting it. Since we are effectively trying to send a microphone signal into the radio, we want to use Mic_Level_Out which has the resistors to reduce the voltage level - which is important since microphones produce a much lower voltage during normal use, since it's taking input from sound waves.  
 
 To use the modem, we need to have a serial connection with the sending Arduino, to send and receive data. If we send data on the common APRS frequencies, the data will appear on numerous tracking websites, such as [aprs.fi](http://aprs.fi).  

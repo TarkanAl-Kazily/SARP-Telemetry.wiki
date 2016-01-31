@@ -8,3 +8,12 @@ Important: The Line_Level_Out is the raw peak to peak voltage of the input. This
 To use the modem, we need to have a serial connection with the sending Arduino, to send and receive data. If we send data on the common APRS frequencies, the data will appear on numerous tracking websites, such as [aprs.fi](http://aprs.fi).  
 
 For use on the rocket, we can have one Arduino collect data, and form a string of numbers that it sends over a serial connection to the second Arduino. The second Arduino has the custom firmware to send the data over the radio to the ground station. Project showing this here: [ArduinoTracker-MicroAPRS](https://github.com/stanleyseow/ArduinoTracker-MicroAPRS).
+
+Ground Station: Signal link - uses soundcard on the computer
+Signalink USB - Soundcard
+APRS Software
+- Xaster (Linux)
+- AGW Packet Engine (Win)
+- UZ7HO Soundmodem (Win)
+- Direwolf (Linux)
+- APRS IS32 (Tracker - Win)

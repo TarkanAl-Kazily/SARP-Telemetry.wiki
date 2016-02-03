@@ -11,7 +11,7 @@ To use the modem, we need to have a serial connection with the sending Arduino, 
 
 For use on the rocket, we can have one Arduino collect data, and form a string of numbers that it sends over a serial connection to the second Arduino. The second Arduino has the custom firmware to send the data over the radio to the ground station. Project showing this here: [ArduinoTracker-MicroAPRS](https://github.com/stanleyseow/ArduinoTracker-MicroAPRS).
 
-Ground Station: Signal link - uses soundcard on the computer [Store Page](http://shop.tigertronics.com/SignaLink-Accessories_c3.htm)
+Ground Station: Signal link - uses soundcard on the computer [Store Page](http://shop.tigertronics.com/SignaLink-Accessories_c3.htm)  
 Signalink USB - Soundcard
 APRS Software
 - Xaster (Linux)

@@ -1,4 +1,4 @@
-Goal: send back flight data from our payload  
+## Goal: send back flight data from our payload  
 Requirements:  
 - Communication range - between 5 to 10 miles
 - Small - fits within the nosecone, with our payload
@@ -11,6 +11,7 @@ MicroModem is 3cm x 5cm and takes information from a Serial connection with an A
 
 An inexpensive ($14) and small (1" x 2" x 4.5" approximate size) radio is the Baofeng BF-888s handheld radio which achieved at least 8 miles in communication to and from the Columbia Tower Repeater from Bainbridge Island. The BF-888s cannot operate on standard APRS frequencies, but that is not necessary for our project (to achieve this functionality, we can retransmit from our ground station on a standard APRS frequency).  
 
+## Testing -- A.K.A. Setting up a ground station!
 The MicroModem has been tested in conjunction with another Baofeng radio (different model, but still uses the same headset pinout) to send short range messages in APRS format. Long range testing will need a developed ground station listening on the selected transmitted frequency with:
 - Antenna with high enough gain and optimization for the frequency and power of transmission, as well as the spin and speed of the rocket which will affect the signal.  
 - A radio to demodulate the signal  

@@ -5,5 +5,14 @@ Requirements:
 - Must be reliable and usable data
 - Design must connect and communicate with our payload  
 
-MicroModem is 3cm x 5cm and takes information over Serial to send using a radio, connected through the headset inputs on a handheld radio.  
-[The MicroModem Board](http://unsigned.io/wp-content/uploads/2014/12/BoardOverview.pdf)
+MicroModem is 3cm x 5cm and takes information from a Serial connection with an Arduino to send over radio, connected through the headset inputs on a handheld radio.  
+
+[The MicroModem Board](http://unsigned.io/wp-content/uploads/2014/12/BoardOverview.pdf)  
+
+An inexpensive ($14) and small (1" x 2" x 4.5" approximate size) radio is the Baofeng BF-888s handheld radio which achieved at least 8 miles in communication to and from the Columbia Tower Repeater from Bainbridge Island. The BF-888s cannot operate on standard APRS frequencies, but that is not necessary for our project (to achieve this functionality, we can retransmit from our ground station on a standard APRS frequency).  
+
+The MicroModem has been tested in conjunction with another Baofeng radio (different model, but still uses the same headset pinout) to send short range messages in APRS format. Long range testing will need a developed ground station listening on the selected transmitted frequency with:
+- Antenna with high enough gain and optimization for the frequency and power of transmission, as well as the spin and speed of the rocket which will affect the signal.  
+- A radio to demodulate the signal  
+- A second modem - I've been recommended things like the the [Signal Link USB](http://www.tigertronics.com/slusbmain.htm) to decode the received unmodulated signal from the radio and send it to the computer.
+- Software to display the packet data received and interpreted by the Signal Link. Something like [AGW Packet Engine](http://www.soundcardpacket.org/default.aspx)  

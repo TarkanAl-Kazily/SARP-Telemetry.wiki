@@ -1,4 +1,5 @@
-## Goal: send back flight data from our payload (Design Overview)  
+## Goal: send back flight data from our payload
+### (Design Overview)  
 Requirements:  
 - Communication range - between 5 to 10 miles
 - Small - fits within the nosecone, with our payload

@@ -30,3 +30,7 @@ The MicroModem has been tested in conjunction with another Baofeng radio (differ
 - A radio to demodulate the signal  
 - A second modem - I've been recommended things like the the [Signal Link USB](http://www.tigertronics.com/slusbmain.htm) to decode the received unmodulated signal from the radio and send it to the computer.
 - Software to display the packet data received and interpreted by the Signal Link. Something like [AGW Packet Engine](http://www.soundcardpacket.org/default.aspx)  
+In addition, some additional testing will need to be done in regards to the BF-888s:
+- Optimal frequency for transmission through the nosecone. If this frequency isn't in the UHF range, then a different handheld radio will be necessary.
+- Battery life - it will be necessary to make sure that the battery in the BF-888s can transmit for 4 hours.
+- Antenna size - investigating in a higher gain antenna compatible with the BF-888s or a similar size radio will make building the ground station easier.

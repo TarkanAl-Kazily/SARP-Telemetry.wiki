@@ -11,20 +11,20 @@ MicroModem is 3cm x 5cm and takes information from a Serial connection with an A
 
 An inexpensive ($14) and small (1" x 2" x 4.5" approximate size, 5oz weight) radio is the Baofeng BF-888s handheld radio which achieved at least 8 miles in communication to and from the Columbia Tower Repeater from Bainbridge Island. The BF-888s cannot operate on standard APRS frequencies, but that is not necessary for our project (to achieve this functionality, we can retransmit from our ground station on a standard APRS frequency).BF-888s needs battery life testing to determine if it's battery life is enough.  
 
-## BF-888s Analysis Summary  
+## BF-888s Analysis and Test Results Summary  
 - At least 8 miles range line of sight
 - Operates on 400 - 470 MHz frequency
 - Dimensions (not counting antenna) 4.53"  x  2.36"  x  1.30"
 - Weight 5.3oz
 
-## MicroModem Analysis Summary  
-- Communicates with Arduino over Serial connection
+## MicroModem Analysis and Test Results Summary  
+- Communicates with Arduino over Serial connection, and operates transmission properly with a handheld radio
 - Price $65 - $100 depending on shipping option
 - Sends APRS format messages
 - Board size is 1.15" x 1.9"
 - Requires 5v power source at 51mA idle power consumption  
 
-## Testing -- A.K.A. Setting up a ground station!
+## Upcoming Testing -- A.K.A. Setting up a ground station!
 The MicroModem has been tested in conjunction with another Baofeng radio (different model, but still uses the same headset pinout) to send short range messages in APRS format. Long range testing will need a developed ground station listening on the selected transmitted frequency with:
 - Antenna with high enough gain and optimization for the frequency and power of transmission, as well as the spin and speed of the rocket which will affect the signal.  
 - A radio to demodulate the signal  

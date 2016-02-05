@@ -17,6 +17,11 @@ An inexpensive ($14) and small (1" x 2" x 4.5" approximate size, 5oz weight) rad
 - Operates on 400 - 470 MHz frequency
 - Dimensions (not counting antenna) 4.53"  x  2.36"  x  1.30"
 - Weight 5.3oz
+### Reasoning for transmitting telemetry data using this radio:
+- At higher frequencies, there is more 'space' for transmissions. So we will be more able to find a clear frequency in the 400 - 470 MHz range than in the 130 - 150 Mhz range.
+- This radio is very inexpensive and small
+- This radio works with the MicroModem to send data in the easily decodable APRS format
+- By not transmitting our main telemetry data on the APRS frequency (144.39 MHz) we do not run the risk of interference from other signals
 
 ## MicroModem Analysis and Test Results Summary  
 - Communicates with Arduino over Serial connection, and operates transmission properly with a handheld radio
@@ -37,6 +42,4 @@ In addition, some additional testing will need to be done in regards to the BF-8
 - Battery life - it will be necessary to make sure that the battery in the BF-888s can transmit for 4 hours.
 - Antenna size - investigating in a higher gain antenna compatible with the BF-888s or a similar size radio will make building the ground station easier.
 
-### Contingency Plan!!!
-
-### APRS Reasoning
+(Contingency Planning)

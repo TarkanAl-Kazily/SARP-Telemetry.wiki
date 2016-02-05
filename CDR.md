@@ -39,4 +39,4 @@ In addition, some additional testing will need to be done in regards to the BF-8
 
 ### Contingency Plan!!!
 
-### APRS Resoning
+### APRS Reasoning

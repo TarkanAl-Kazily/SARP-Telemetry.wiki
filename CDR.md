@@ -43,4 +43,4 @@ In addition, some additional testing will need to be done in regards to the BF-8
 - Battery life - it will be necessary to make sure that the battery in the BF-888s can transmit for 4 hours.
 - Antenna size - investigating in a higher gain antenna compatible with the BF-888s or a similar size radio will make building the ground station easier.
 
-[Contingency Planning](Contingency Planning)
+[Contingency Planning](Contingency Plans)

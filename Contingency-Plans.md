@@ -9,6 +9,7 @@ Case 1 is the optimal case, in which our main telemetry system works perfectly. 
 
 ## Contingency Plan for Cases 2-4 - getting garbage or no data from the rocket  
 In this case, we don't have accurate location data, but we are receiving a signal from the rocket. Likely causes for this outcome is a poor connection between the Arduino and the MicroModem, a poor connection between the MicroModem and the radio, or a fault in our ground station (which is fixable pre-launch). To resolve this issue (and the later ones), having a second GPS+Transmitter dedicated solely to transmitting GPS location provides location information redundancy.  
+
 [BigRedBee](http://www.bigredbee.com/index.htm) has a number of different GPS APRS transmitters that we can purchase for prices between $100 to $500 (or more). They include a GPS and a transmitter, all self contained, and can be programmed for a specific frequency and call sign based on our needs. They are powered via a Lithium Ion battery (based on the model - between 3V and 9V), and thus can be on a separate, secure power system. They transmit using APRS protocol, and can be picked up on the APRS tracking system, allowing our rocket to show up on websites like [aprs.fi](aprs.fi) for ease of tracking.  
 
 ## Contingency Plan for Case 5 - telemetry pre-launch tests come up negative

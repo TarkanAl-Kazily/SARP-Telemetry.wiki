@@ -23,6 +23,7 @@ An inexpensive ($14) and small (1" x 2" x 4.5" approximate size, 5oz weight) rad
 - This radio is very inexpensive and small
 - This radio works with the MicroModem to send data in the easily decodable APRS format
 - By not transmitting our main telemetry data on the APRS frequency (144.39 MHz) we do not run the risk of interference from other signals
+- A smaller antenna is more effective at UHF (400 MHz) than VHF (144 MHz)  
 
 ## MicroModem Analysis and Test Results Summary  
 - Communicates with Arduino over Serial connection, and operates transmission properly with a handheld radio

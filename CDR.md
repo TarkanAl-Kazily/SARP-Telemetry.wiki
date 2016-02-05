@@ -42,5 +42,6 @@ In addition, some additional testing will need to be done in regards to the BF-8
 - Optimal frequency for transmission through the nosecone. If this frequency isn't in the UHF range, then a different handheld radio will be necessary.
 - Battery life - it will be necessary to make sure that the battery in the BF-888s can transmit for 4 hours.
 - Antenna size - investigating in a higher gain antenna compatible with the BF-888s or a similar size radio will make building the ground station easier.
+- **Electronic Interference** - we will need to ensure that the electronic components in the nosecone are shielded from radio frequency interference, as that causes noise and destroys data and the electronic components. This is particularly important concerning the Cosmic Ray Detector, since we do not want to create false positives by transmitting.  
 
 ##[Contingency Plans](Contingency Plans)

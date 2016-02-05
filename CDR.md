@@ -16,7 +16,7 @@ An inexpensive ($14) and small (1" x 2" x 4.5" approximate size, 5oz weight) rad
 - At least 8 miles range line of sight
 - Operates on 400 - 470 MHz frequency
 - Dimensions (not counting antenna) 4.53"  x  2.36"  x  1.30"
-- Weight 5.3oz  
+- Weight 5.3oz   
 ### Reasoning for transmitting telemetry data using this radio:
 - At higher frequencies, there is more 'space' for transmissions. So we will be more able to find a clear frequency in the 400 - 470 MHz range than in the 130 - 150 Mhz range.
 - This radio is very inexpensive and small

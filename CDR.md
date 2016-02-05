@@ -6,6 +6,8 @@ Requirements:
 - Must be reliable and usable data
 - Design must connect and communicate with our payload  
 
+**To accomplish this, use of Ham Radio Licensed Frequencies that require a person with a Technician license.**  
+
 MicroModem is 3cm x 5cm and takes information from a Serial connection with an Arduino to send over radio, connected through the headset inputs on a handheld radio.  
 
 [The MicroModem Board](http://unsigned.io/wp-content/uploads/2014/12/BoardOverview.pdf)  

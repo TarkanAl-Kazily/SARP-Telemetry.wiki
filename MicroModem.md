@@ -18,4 +18,6 @@ APRS Software
 - AGW Packet Engine (Win)
 - UZ7HO Soundmodem (Win)
 - Direwolf (Linux)
-- [APRS IS32](http://aprsisce.wikidot.com) (Tracker - Win)
+- [APRS IS32](http://aprsisce.wikidot.com) (Tracker - Win)  
+
+Maybe get software from one of these links? [http://www.aprs2.net/links.htm](http://www.aprs2.net/links.htm)

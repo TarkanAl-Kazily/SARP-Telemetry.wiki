@@ -1,4 +1,4 @@
-# Ground Station Tests -- Tests focused on ensuring the ground station is functioning.  
+## Ground Station Tests -- Tests focused on ensuring the ground station is functioning.  
 
 ### Basic Tests -- Using a computer to supply data, using fake data.  
 1. We can send a text message (a.k.a. data) with a MicroModem and receive and display it with the ground station computer.  
@@ -6,7 +6,7 @@
 3. We can send both GPS location data and text message at the same time and receive them.  
 4. We can do this from long range.  
 
-# Arduino Telemetry Tests -- Tests focused on ensuring that the telemetry package is sending.  
+## Arduino Telemetry Tests -- Tests focused on ensuring that the telemetry package is sending.  
 
 ### Intermediate Tests -- Using an Arduino to supply data, using fake data.  
 1. We can send a text message originating from an Arduino to a MicroModem and receive and display it with the ground station computer.  

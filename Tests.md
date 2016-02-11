@@ -21,6 +21,7 @@
 ### Interference Tests -- Ensuring that we can shield our sensors and reduce radio interference.  
 1. Compare sensor data with expected data while transmitting for accuracy.  
 2. Compare transmitted telemetry data when transmitted alone vs with backup transmitter.  
+3. Test quality of backup locator when concurrently transmitting.  
 
 ### Optimization Tests -- Ensuring that the radio is the right one for the job.
 1. Test radio's battery life while transmitting - must be 4 hours minimum.
